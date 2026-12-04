@@ -1,0 +1,54 @@
+<resources>
+    <string name="app_name">ThemeExplorer</string>
+
+    <!-- Τίτλοι Toolbar -->
+    <string name="title_main">Explore My Theme</string>
+    <string name="title_detail">Παρουσίαση</string>
+    <string name="title_about">Σχετικά</string>
+
+    <!-- MainActivity -->
+    <string name="main_title">Skyrim Dragons</string>
+    <string name="hero_image_description">Εξώφυλλο του The Elder Scrolls V: Skyrim με τον Dragonborn</string>
+    <string name="hero_intro">The Elder Scrolls V: Skyrim is a single-player role-playing video game developed by Bethesda Game Studios and published by Bethesda Softworks. Two hundred years have passed since the events of The Elder Scrolls IV: Oblivion, and it is now 4E 201. The High King of Skyrim has been killed, and the threat of Civil War looms over the land of Skyrim; One side wishes to secede from the weakened Third Empire, while the other wishes to remain a part of it. To make matters worse, this schism is the final event in a prophecy foretold by the Elder Scrolls that will lead to the return of the dragons under Alduin, the Nordic god of destruction.</string>
+    <string name="label_name">Το όνομά σου</string>
+    <string name="hint_name">Πληκτρολογήστε εδώ</string>
+    <string name="label_topic">Επίλεξε θέμα</string>
+    <string name="btn_open">Προβολή</string>
+    <string name="btn_clear">Καθαρισμός</string>
+    <string name="sources_note">Οι πηγές των εικόνων και των κειμένων βρίσκονται στο αρχείο Sources.txt.</string>
+    <string name="name_required">Παρακαλώ συμπληρώστε το όνομά σας</string>
+
+    <!-- Menu -->
+    <string name="instructions">Οδηγίες</string>
+    <string name="about">Σχετικά</string>
+    <string name="short_instructions">Γράψτε το όνομά σας, επιλέξτε θέμα και πατήστε Προβολή.</string>
+
+    <!-- DetailActivity -->
+    <string name="topic_image_description">Εικόνα του επιλεγμένου θέματος</string>
+    <string name="welcome_name">Καλώς ήρθες, %1$s!</string>
+    <string name="rating_label">Πόσο σας άρεσε το θέμα;</string>
+    <string name="rating_toast">Βαθμολογία: %1$d / 5</string>
+    <string name="btn_back">Επιστροφή</string>
+
+    <!-- AboutActivity -->
+    <string name="logo_description">Λογότυπο εφαρμογής</string>
+    <string name="about_subtitle">Πρώτη εργασία Android με Java</string>
+    <string name="student_label">Στοιχεία φοιτητή</string>
+    <string name="student_info">Aggelos Psaras – p23201</string>
+    <string name="course_label">Μάθημα</string>
+    <string name="course_name">Σύγχρονα Θέματα Τεχνολογίας Λογισμικού - Λογισμικό για Κινητές Συσκευές</string>
+    <string name="semester_department">7ο εξάμηνο, Τμήμα Πληροφορικής, Πανεπιστήμιο Πειραιώς</string>
+
+    <!-- Θέματα (ίδια σειρά με τις εικόνες topic_1, topic_2, topic_3) -->
+    <string-array name="topic_titles">
+        <item>Alduin the World-Eater</item>
+        <item>Paarthurnax</item>
+        <item>Akatosh, the Dragon God of Time</item>
+    </string-array>
+
+    <string-array name="topic_descriptions">
+        <item>Alduin (Dragon Language: Al–Du–In, \"Destroyer–Devour–Master\"), the World Eater, also considered an alternative name of Akatosh by some of Tamriel, is a dragon and the primary antagonist of The Elder Scrolls V: Skyrim\'s Main Quest. He is considered the \"wellspring\" of the Nordic pantheon, as well as the harbinger of the apocalypse. He is also described as the \"creator of dragon civilization\" in one particular text. A prophecy foretelling Alduin\'s return is on Alduin\'s Wall, located at Sky Haven Temple, built in the First Era and recounted in the Book of the Dragonborn, and possibly on Elder Scroll. It tells that the World-Eater will return after various tumultuous events have occurred, retelling events have led up to this point, and claiming that the Last Dragonborn will come forth at that time.</item>
+        <item>Paarthurnax (Dragon Language: Paar–Thur–Nax, \"Ambition–Overlord–Cruelty\"), called \"the Old One\" by other dov, is the leader of the Greybeards. He served as Alduin\'s lieutenant during the Dragon War in the Merethic Era, during which he was said to have committed and witnessed unspeakable atrocities against mankind. The Dragonborn interacts with Paarthurnax as a student to a wise mentor. The reformed dragon teaches them the Thu\'um and the secret to defeating Alduin through philosophical conversations about overcoming one\'s dark, innate nature. Ultimately, their relationship hinges on a final, heavy choice: the Dragonborn must either spare their invaluable guide or execute him for his ancient crimes at the behest of the Blades.</item>
+        <item>He is the chief deity of the Divines, the official religion of the human empires throughout much of Tamriel\'s history. He represents the qualities of endurance, invincibility, and everlasting legitimacy. Along with Lorkhan and Mara, he is one of three deities found in almost every Tamrielic religion, with only the Dunmer, Orsimer, Argonian, and Kothringi not having a dragon god of time in their pantheons.</item>
+    </string-array>
+</resources>
